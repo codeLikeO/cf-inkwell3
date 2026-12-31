@@ -1,0 +1,20 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "cf-inkwell3",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-12-03",
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [{
+    "binding": "DB",
+    "database_name": "222",
+    "database_id": "d0f9eb97-84dd-4229-9e6b-dae6ca14a2c4",
+    "migrations_dir": "migrations"
+  }]
+}
